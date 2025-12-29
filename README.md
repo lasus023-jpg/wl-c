@@ -1,6 +1,6 @@
-# Waline Example
+# Contoh Waline
 
-This directory is a brief example of a [Waline](https://waline.js.org/) app that can be deployed with Vercel and zero configuration.
+Direktori ini adalah contoh singkat dari aplikasi [Waline](https://waline.js.org/) yang dapat diimplementasikan dengan Vercel dan tanpa konfigurasi.
 
 ## Deploy Your Own
 
