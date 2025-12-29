@@ -32,9 +32,9 @@ module.exports = Waline();
 }
 ```
 
-### Deploying From Your Terminal
+## Deploying Dari Terminal Anda (optional)
 
-You can deploy your new Waline project with a single command from your terminal using [Vercel CLI](https://vercel.com/download):
+Anda dapat menyebarkan proyek Waline baru Anda dengan satu perintah dari terminal Anda menggunakan [Vercel CLI](https://vercel.com/download):
 
 ```shell
 vercel
